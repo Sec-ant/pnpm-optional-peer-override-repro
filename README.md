@@ -2,7 +2,7 @@
 
 An offline install passes with an empty store and fails with `ERR_PNPM_PEER_DEP_ISSUES` after adding just `follow-redirects@1.15.9` to the store. Both runs start with the same lockfile and bind `debug@4.4.1`.
 
-[Reproduce](#reproduce) · [Workaround](#workaround-on-pnpm-12) · [Proposed fix and patch](#proposed-fix)
+You can [declare the missing range explicitly](#workaround-on-pnpm-12) or [try the patch for implicit peer ranges](#proposed-fix).
 
 ## Reproduce
 
