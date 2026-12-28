@@ -1,0 +1,7 @@
+{
+  "name": "pnpm-optional-peer-override-repro",
+  "private": true,
+  "scripts": {
+    "repro": "python3 repro.py \"$npm_execpath\""
+  }
+}
